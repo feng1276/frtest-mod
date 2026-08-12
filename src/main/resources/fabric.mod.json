@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "frtest-mod",
+	"version": "${version}",
+	"name": "FRTEST Mod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/frtest-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.fr.frtest.FRTESTMod"
+		],
+		"fabric-datagen": [
+			"com.fr.frtest.FRTESTModDataGenerator"
+		],
+		"client": [
+			"com.fr.frtest.FRTESTModClient"
+		]
+	},
+	"mixins": [
+		"frtest-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
